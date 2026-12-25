@@ -86,7 +86,7 @@ echo.
 
 :: Main Code Begin
 :main_menu
-call :printHeader "NConvert-Interface"
+call :printHeader "NConvert-Interface-Win1011"
 echo.
 echo.
 echo.
@@ -97,7 +97,7 @@ echo.
 echo.
 echo.
 echo.
-echo     1. Run NConvert-Interface
+echo     1. Run NConvert-Interface-Win1011
 echo.
 echo     2. Install Requirements
 echo.
@@ -147,7 +147,7 @@ if not exist ".\VENV\Scripts\activate.bat" (
 :: Activate the virtual environment
 echo Activating virtual environment...
 call .\VENV\Scripts\activate.bat
-echo Launching NConvert Gradio Batch...
+echo Launching NConvert-Interface-Win1011...
 echo.
 
 :: Run the Python script (now using VENV python)
