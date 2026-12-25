@@ -1,5 +1,5 @@
-# NConvert-Interface
-Status: Working - Recently had overhaul and assessment.
+# NConvert-Interface-Win1011
+Status: Working - Recently had overhaul and assessment. Elsewhere I have developed NConvert-Interface-Nix25, so Name NConvert-Interface-Win1011 in Current README.md being read, is the correct name for this program, but scripts do not reflect this yet.
 
 ### Description:
 Its a Python QTWeb Gradio interface for converting ANY image format to ANY imgage format, even rare ones like .pspimage, all made possible through NConvert binary command line tool. The program provides a user-friendly menu to set the source folder, input file format, and desired output format. The scripts ensures efficient and seamless conversion and management of image files, making it a practical tool for users needing to process multiple common format such as `.jpg`, `.bmp`, `.png`, etc, and also less common formats such as`.pspimage`, and vice versa, and another thing, it does this recursively through subfolders, so you can just aim it at windows pictures folder, and everything will be where it was, just in the new format too.
